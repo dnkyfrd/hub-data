@@ -1,5 +1,47 @@
 [
   {
+    "id": 22929,
+    "name": "Jarkko Laineen puistikko",
+    "latitude": "60.4391034",
+    "longitude": "22.2612626",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 28896,
+    "name": "Kauppahalli",
+    "latitude": "60.4501595",
+    "longitude": "22.2657382",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 26807,
+    "name": "Tavasti",
+    "latitude": "60.4558148",
+    "longitude": "22.3013425",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22482,
+    "name": "Linja-autoasema",
+    "latitude": "60.4573504",
+    "longitude": "22.2685368",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22501,
+    "name": "Lönnrothinpuisto",
+    "latitude": "60.4532801",
+    "longitude": "22.2744718",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22952,
+    "name": "Educarium",
+    "latitude": "60.4580762",
+    "longitude": "22.2861068",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22967,
     "name": "K-Supermarket Nummenpakka",
     "latitude": "60.457509",
@@ -7,73 +49,38 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22475,
-    "name": "Ikituuri",
-    "latitude": "60.4610987",
-    "longitude": "22.2862437",
+    "id": 22962,
+    "name": "Kupittaan urheiluhalli",
+    "latitude": "60.4462399",
+    "longitude": "22.2932631",
     "thumbnail_url": ""
   },
   {
-    "id": 22950,
-    "name": "Sairashuoneenpuisto",
-    "latitude": "60.4442444",
-    "longitude": "22.2524026",
+    "id": 27855,
+    "name": "Turun Caribia",
+    "latitude": "60.4602396",
+    "longitude": "22.2887898",
     "thumbnail_url": ""
   },
   {
-    "id": 22975,
-    "name": "Kaivokatu",
-    "latitude": "60.4525063",
-    "longitude": "22.2848422",
+    "id": 23146,
+    "name": "Kerttu",
+    "latitude": "60.4538579",
+    "longitude": "22.2574348",
     "thumbnail_url": ""
   },
   {
-    "id": 22953,
-    "name": "Calonia",
-    "latitude": "60.4568824",
-    "longitude": "22.2856822",
+    "id": 27171,
+    "name": "Sport Sirkka",
+    "latitude": "60.4477071",
+    "longitude": "22.2826643",
     "thumbnail_url": ""
   },
   {
-    "id": 22488,
-    "name": "Port Arthur",
-    "latitude": "60.4464851",
-    "longitude": "22.2435433",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23148,
-    "name": "Kaakelitehdas",
-    "latitude": "60.4571084",
-    "longitude": "22.2365246",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23267,
-    "name": "Logomo",
-    "latitude": "60.4570242",
-    "longitude": "22.2598486",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 26542,
-    "name": "Kävelykatu länsi",
-    "latitude": "60.4503029",
-    "longitude": "22.2610145",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 26733,
-    "name": "Prisma Itäharju 2",
-    "latitude": "60.4466734",
-    "longitude": "22.3215573",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 26556,
-    "name": "S-market Halinen",
-    "latitude": "60.470072",
-    "longitude": "22.3057786",
+    "id": 23634,
+    "name": "Assari",
+    "latitude": "60.4538963",
+    "longitude": "22.2873736",
     "thumbnail_url": ""
   },
   {
@@ -91,38 +98,31 @@
     "thumbnail_url": ""
   },
   {
-    "id": 23268,
-    "name": "Päärautatieasema",
-    "latitude": "60.4555335",
-    "longitude": "22.2590283",
+    "id": 26556,
+    "name": "S-market Halinen",
+    "latitude": "60.470072",
+    "longitude": "22.3057786",
     "thumbnail_url": ""
   },
   {
-    "id": 22932,
-    "name": "Tyyssija",
-    "latitude": "60.4625973",
-    "longitude": "22.28813",
+    "id": 26542,
+    "name": "Kävelykatu länsi",
+    "latitude": "60.4503029",
+    "longitude": "22.2610145",
     "thumbnail_url": ""
   },
   {
-    "id": 22501,
-    "name": "Lönnrothinpuisto",
-    "latitude": "60.4532801",
-    "longitude": "22.2744718",
+    "id": 23267,
+    "name": "Logomo",
+    "latitude": "60.4570242",
+    "longitude": "22.2598486",
     "thumbnail_url": ""
   },
   {
-    "id": 22987,
-    "name": "Lonttinen",
-    "latitude": "60.4589127",
-    "longitude": "22.2744768",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22481,
-    "name": "Puutori",
-    "latitude": "60.4546684",
-    "longitude": "22.2686566",
+    "id": 23029,
+    "name": "Kivikartiontie B",
+    "latitude": "60.4377613",
+    "longitude": "22.2872011",
     "thumbnail_url": ""
   },
   {
@@ -133,10 +133,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 23084,
-    "name": "Teatteri",
-    "latitude": "60.4463597",
-    "longitude": "22.264509",
+    "id": 22987,
+    "name": "Lonttinen",
+    "latitude": "60.4589127",
+    "longitude": "22.2744768",
     "thumbnail_url": ""
   },
   {
@@ -147,24 +147,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22989,
+    "name": "Koulu",
+    "latitude": "60.4496953",
+    "longitude": "22.2641104",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 26733,
+    "name": "Prisma Itäharju 2",
+    "latitude": "60.4466734",
+    "longitude": "22.3215573",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22931,
     "name": "Kirjastosilta",
     "latitude": "60.4495967",
     "longitude": "22.2714027",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23026,
-    "name": "Pharmacity",
-    "latitude": "60.4491759",
-    "longitude": "22.2921065",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23634,
-    "name": "Assari",
-    "latitude": "60.4538963",
-    "longitude": "22.2873736",
     "thumbnail_url": ""
   },
   {
@@ -182,24 +182,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 26586,
-    "name": "Kauppatori",
-    "latitude": "60.4517292",
-    "longitude": "22.2683004",
+    "id": 22928,
+    "name": "Kaasukello",
+    "latitude": "60.4364546",
+    "longitude": "22.2453578",
     "thumbnail_url": ""
   },
   {
-    "id": 22476,
-    "name": "Kätilöpolku",
-    "latitude": "60.4516064",
-    "longitude": "22.2933979",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22929,
-    "name": "Jarkko Laineen puistikko",
-    "latitude": "60.4391034",
-    "longitude": "22.2612626",
+    "id": 22484,
+    "name": "Kristiinankatu",
+    "latitude": "60.4480771",
+    "longitude": "22.2660458",
     "thumbnail_url": ""
   },
   {
@@ -210,66 +203,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22493,
-    "name": "Rajupaja Areena",
-    "latitude": "60.4426254",
-    "longitude": "22.2884669",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22498,
-    "name": "Turun linna",
-    "latitude": "60.4359031",
-    "longitude": "22.2304077",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22480,
-    "name": "Vähätori",
-    "latitude": "60.4510958",
-    "longitude": "22.2729404",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23660,
-    "name": "Rakuunatie",
-    "latitude": "60.4360939",
-    "longitude": "22.3024989",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22492,
-    "name": "Kirkkotie",
-    "latitude": "60.4580167",
-    "longitude": "22.2926972",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22482,
-    "name": "Linja-autoasema",
-    "latitude": "60.4573504",
-    "longitude": "22.2685368",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23146,
-    "name": "Kerttu",
-    "latitude": "60.4538579",
-    "longitude": "22.2574348",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 27855,
-    "name": "Turun Caribia",
-    "latitude": "60.4602396",
-    "longitude": "22.2887898",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22997,
-    "name": "Kauppiaskatu",
-    "latitude": "60.4526712",
-    "longitude": "22.2671211",
+    "id": 23084,
+    "name": "Teatteri",
+    "latitude": "60.4463597",
+    "longitude": "22.264509",
     "thumbnail_url": ""
   },
   {
@@ -277,13 +214,6 @@
     "name": "Tammispaltantie",
     "latitude": "60.4670315",
     "longitude": "22.256133",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22491,
-    "name": "Piispankatu",
-    "latitude": "60.4564251",
-    "longitude": "22.2801175",
     "thumbnail_url": ""
   },
   {
@@ -301,24 +231,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 26807,
-    "name": "Tavasti",
-    "latitude": "60.4558148",
-    "longitude": "22.3013425",
+    "id": 26557,
+    "name": "Prisma Tampereentie ",
+    "latitude": "60.4738782",
+    "longitude": "22.2865381",
     "thumbnail_url": ""
   },
   {
-    "id": 23042,
-    "name": "Kupittaan palloiluhalli",
-    "latitude": "60.4461602",
-    "longitude": "22.3003524",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22977,
-    "name": "Rauhankatu",
-    "latitude": "60.4505506",
-    "longitude": "22.2517094",
+    "id": 23026,
+    "name": "Pharmacity",
+    "latitude": "60.4491759",
+    "longitude": "22.2921065",
     "thumbnail_url": ""
   },
   {
@@ -329,115 +252,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22477,
-    "name": "Tykistökatu",
-    "latitude": "60.4503126",
-    "longitude": "22.2941139",
-    "thumbnail_url": ""
-  },
-  {
     "id": 27923,
     "name": "Kirstinpuisto",
     "latitude": "60.4490862",
     "longitude": "22.2369527",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32869,
-    "name": "Nunnakatu",
-    "latitude": "60.4503737",
-    "longitude": "22.2739796",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22478,
-    "name": "Kiinamyllynkatu",
-    "latitude": "60.4535403",
-    "longitude": "22.2866745",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22951,
-    "name": "Lenkkipolku",
-    "latitude": "60.4485093",
-    "longitude": "22.2923332",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22896,
-    "name": "Q-talo",
-    "latitude": "60.4600009",
-    "longitude": "22.2981196",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23003,
-    "name": "Samppis",
-    "latitude": "60.4452963",
-    "longitude": "22.2646925",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22479,
-    "name": "Uudenmaantulli",
-    "latitude": "60.4464348",
-    "longitude": "22.2840595",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22952,
-    "name": "Educarium",
-    "latitude": "60.4580762",
-    "longitude": "22.2861068",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22972,
-    "name": "Turun AMK",
-    "latitude": "60.448696",
-    "longitude": "22.2967089",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 26573,
-    "name": "Amtmanninkatu",
-    "latitude": "60.4425647",
-    "longitude": "22.2314854",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22913,
-    "name": "Rauninaukio",
-    "latitude": "60.4627935",
-    "longitude": "22.2634874",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22487,
-    "name": "Satama",
-    "latitude": "60.4337839",
-    "longitude": "22.2222318",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22484,
-    "name": "Kristiinankatu",
-    "latitude": "60.4480771",
-    "longitude": "22.2660458",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22934,
-    "name": "Civiksenpolku",
-    "latitude": "60.464317",
-    "longitude": "22.2933878",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22989,
-    "name": "Koulu",
-    "latitude": "60.4496953",
-    "longitude": "22.2641104",
     "thumbnail_url": ""
   },
   {
@@ -448,6 +266,34 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22936,
+    "name": "Yo-kylä 62-64",
+    "latitude": "60.4624938",
+    "longitude": "22.3013666",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22491,
+    "name": "Piispankatu",
+    "latitude": "60.4564251",
+    "longitude": "22.2801175",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29166,
+    "name": "Ratakatu / Tukholmankatu",
+    "latitude": "60.4493627",
+    "longitude": "22.2431651",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 23003,
+    "name": "Samppis",
+    "latitude": "60.4452963",
+    "longitude": "22.2646925",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22486,
     "name": "Föri",
     "latitude": "60.441643",
@@ -455,10 +301,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22928,
-    "name": "Kaasukello",
-    "latitude": "60.4364546",
-    "longitude": "22.2453578",
+    "id": 22972,
+    "name": "Turun AMK",
+    "latitude": "60.448696",
+    "longitude": "22.2967089",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 23148,
+    "name": "Kaakelitehdas",
+    "latitude": "60.4571084",
+    "longitude": "22.2365246",
     "thumbnail_url": ""
   },
   {
@@ -469,17 +322,31 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22500,
-    "name": "Ursininkatu",
-    "latitude": "60.4463908",
-    "longitude": "22.2593708",
+    "id": 22997,
+    "name": "Kauppiaskatu",
+    "latitude": "60.4526712",
+    "longitude": "22.2671211",
     "thumbnail_url": ""
   },
   {
-    "id": 23033,
-    "name": "Hippoksentie",
-    "latitude": "60.4430797",
-    "longitude": "22.2984177",
+    "id": 22478,
+    "name": "Kiinamyllynkatu",
+    "latitude": "60.4535403",
+    "longitude": "22.2866745",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22492,
+    "name": "Kirkkotie",
+    "latitude": "60.4580167",
+    "longitude": "22.2926972",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22498,
+    "name": "Turun linna",
+    "latitude": "60.4359031",
+    "longitude": "22.2304077",
     "thumbnail_url": ""
   },
   {
@@ -497,10 +364,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29166,
-    "name": "Ratakatu / Tukholmankatu",
-    "latitude": "60.4493627",
-    "longitude": "22.2431651",
+    "id": 23268,
+    "name": "Päärautatieasema",
+    "latitude": "60.4555335",
+    "longitude": "22.2590283",
     "thumbnail_url": ""
   },
   {
@@ -511,6 +378,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 23660,
+    "name": "Rakuunatie",
+    "latitude": "60.4360939",
+    "longitude": "22.3024989",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22949,
     "name": "Hansakatu",
     "latitude": "60.4420482",
@@ -518,10 +392,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22485,
-    "name": "Vesibussi",
-    "latitude": "60.4433794",
-    "longitude": "22.253913",
+    "id": 22977,
+    "name": "Rauhankatu",
+    "latitude": "60.4505506",
+    "longitude": "22.2517094",
     "thumbnail_url": ""
   },
   {
@@ -532,17 +406,52 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22964,
-    "name": "Kurjenkaivonkenttä",
-    "latitude": "60.4515382",
-    "longitude": "22.2890536",
+    "id": 23042,
+    "name": "Kupittaan palloiluhalli",
+    "latitude": "60.4461602",
+    "longitude": "22.3003524",
     "thumbnail_url": ""
   },
   {
-    "id": 22506,
-    "name": "Puolalankatu",
-    "latitude": "60.4525341",
-    "longitude": "22.26184",
+    "id": 22481,
+    "name": "Puutori",
+    "latitude": "60.4546684",
+    "longitude": "22.2686566",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22934,
+    "name": "Civiksenpolku",
+    "latitude": "60.464317",
+    "longitude": "22.2933878",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22951,
+    "name": "Lenkkipolku",
+    "latitude": "60.4485093",
+    "longitude": "22.2923332",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22488,
+    "name": "Port Arthur",
+    "latitude": "60.4464851",
+    "longitude": "22.2435433",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 23033,
+    "name": "Hippoksentie",
+    "latitude": "60.4430797",
+    "longitude": "22.2984177",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22913,
+    "name": "Rauninaukio",
+    "latitude": "60.4627935",
+    "longitude": "22.2634874",
     "thumbnail_url": ""
   },
   {
@@ -560,6 +469,20 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22950,
+    "name": "Sairashuoneenpuisto",
+    "latitude": "60.4442444",
+    "longitude": "22.2524026",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22493,
+    "name": "Rajupaja Areena",
+    "latitude": "60.4426254",
+    "longitude": "22.2884669",
+    "thumbnail_url": ""
+  },
+  {
     "id": 23035,
     "name": "Askaistentie",
     "latitude": "60.4374266",
@@ -574,10 +497,31 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22953,
+    "name": "Calonia",
+    "latitude": "60.4568824",
+    "longitude": "22.2856822",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22947,
     "name": "Purserinpuisto",
     "latitude": "60.4379473",
     "longitude": "22.2437012",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22480,
+    "name": "Vähätori",
+    "latitude": "60.4510958",
+    "longitude": "22.2729404",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32869,
+    "name": "Nunnakatu",
+    "latitude": "60.4503737",
+    "longitude": "22.2739796",
     "thumbnail_url": ""
   },
   {
@@ -588,10 +532,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 26557,
-    "name": "Prisma Tampereentie ",
-    "latitude": "60.4738782",
-    "longitude": "22.2865381",
+    "id": 22506,
+    "name": "Puolalankatu",
+    "latitude": "60.4525341",
+    "longitude": "22.26184",
     "thumbnail_url": ""
   },
   {
@@ -609,13 +553,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22903,
-    "name": "Ramstedtinkatu ",
-    "latitude": "60.4629101",
-    "longitude": "22.2787",
-    "thumbnail_url": ""
-  },
-  {
     "id": 22940,
     "name": "Koskenniemenkatu",
     "latitude": "60.4529637",
@@ -623,10 +560,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22500,
+    "name": "Ursininkatu",
+    "latitude": "60.4463908",
+    "longitude": "22.2593708",
+    "thumbnail_url": ""
+  },
+  {
     "id": 26574,
     "name": "Kupittaa",
     "latitude": "60.4508082",
     "longitude": "22.2960616",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22485,
+    "name": "Vesibussi",
+    "latitude": "60.4433794",
+    "longitude": "22.253913",
     "thumbnail_url": ""
   },
   {
@@ -651,10 +602,45 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22903,
+    "name": "Ramstedtinkatu ",
+    "latitude": "60.4629101",
+    "longitude": "22.2787",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22918,
     "name": "Kirjurinaukio",
     "latitude": "60.4336901",
     "longitude": "22.3467429",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 26573,
+    "name": "Amtmanninkatu",
+    "latitude": "60.4425647",
+    "longitude": "22.2314854",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22475,
+    "name": "Ikituuri",
+    "latitude": "60.4610987",
+    "longitude": "22.2862437",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22476,
+    "name": "Kätilöpolku",
+    "latitude": "60.4516064",
+    "longitude": "22.2933979",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22964,
+    "name": "Kurjenkaivonkenttä",
+    "latitude": "60.4515382",
+    "longitude": "22.2890536",
     "thumbnail_url": ""
   },
   {
@@ -672,6 +658,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22975,
+    "name": "Kaivokatu",
+    "latitude": "60.4525063",
+    "longitude": "22.2848422",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22959,
     "name": "Rafael Paasion aukio",
     "latitude": "60.4481524",
@@ -686,17 +679,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22966,
+    "name": "Patterinhaka",
+    "latitude": "60.4458938",
+    "longitude": "22.2256995",
+    "thumbnail_url": ""
+  },
+  {
     "id": 26548,
     "name": "Prisma Länsikeskus",
     "latitude": "60.4739496",
     "longitude": "22.2268056",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 28896,
-    "name": "Kauppahalli",
-    "latitude": "60.4501595",
-    "longitude": "22.2657382",
     "thumbnail_url": ""
   },
   {
@@ -714,17 +707,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 23029,
-    "name": "Kivikartiontie B",
-    "latitude": "60.4377613",
-    "longitude": "22.2872011",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23006,
-    "name": "Toivolankatu",
-    "latitude": "60.4376844",
-    "longitude": "22.2677286",
+    "id": 22477,
+    "name": "Tykistökatu",
+    "latitude": "60.4503126",
+    "longitude": "22.2941139",
     "thumbnail_url": ""
   },
   {
@@ -735,6 +721,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 26586,
+    "name": "Kauppatori",
+    "latitude": "60.4517292",
+    "longitude": "22.2683004",
+    "thumbnail_url": ""
+  },
+  {
     "id": 31504,
     "name": "Köydenpunojankatu",
     "latitude": "60.4560401",
@@ -742,10 +735,38 @@
     "thumbnail_url": ""
   },
   {
+    "id": 23006,
+    "name": "Toivolankatu",
+    "latitude": "60.4376844",
+    "longitude": "22.2677286",
+    "thumbnail_url": ""
+  },
+  {
     "id": 23008,
     "name": "K-Market Vähä-Heikkilä",
     "latitude": "60.4368343",
     "longitude": "22.2578331",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22487,
+    "name": "Satama",
+    "latitude": "60.4337839",
+    "longitude": "22.2222318",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22479,
+    "name": "Uudenmaantulli",
+    "latitude": "60.4464348",
+    "longitude": "22.2840595",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22932,
+    "name": "Tyyssija",
+    "latitude": "60.4625973",
+    "longitude": "22.28813",
     "thumbnail_url": ""
   },
   {
@@ -763,6 +784,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 22896,
+    "name": "Q-talo",
+    "latitude": "60.4600009",
+    "longitude": "22.2981196",
+    "thumbnail_url": ""
+  },
+  {
     "id": 22906,
     "name": "Nättäri",
     "latitude": "60.4851306",
@@ -774,20 +802,6 @@
     "name": "Kävelykatu Itä",
     "latitude": "60.4509919",
     "longitude": "22.2629893",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22966,
-    "name": "Patterinhaka",
-    "latitude": "60.4458938",
-    "longitude": "22.2256995",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22936,
-    "name": "Yo-kylä 62-64",
-    "latitude": "60.4624938",
-    "longitude": "22.3013666",
     "thumbnail_url": ""
   },
   {
@@ -1040,13 +1054,6 @@
     "name": "Forum Marinum",
     "latitude": "60.4369299",
     "longitude": "22.2369289",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 27171,
-    "name": "Sport Sirkka",
-    "latitude": "60.4477071",
-    "longitude": "22.2826643",
     "thumbnail_url": ""
   },
   {
@@ -1397,13 +1404,6 @@
     "name": "Pääskysilta",
     "latitude": "60.4515481",
     "longitude": "22.3352674",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22962,
-    "name": "Kupittaan urheiluhalli",
-    "latitude": "60.4462399",
-    "longitude": "22.2932631",
     "thumbnail_url": ""
   },
   {

@@ -210,13 +210,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 36821,
-    "name": "Leiden Mauritsstraat",
-    "latitude": "52.1645375",
-    "longitude": "4.4978281",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29927,
     "name": "Museum Marinevliegkamp",
     "latitude": "52.1747519",
@@ -231,24 +224,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29557,
-    "name": "Bio Science Park",
-    "latitude": "52.1664702",
-    "longitude": "4.4595661",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 37163,
-    "name": " Betaplein",
-    "latitude": "52.1456606",
-    "longitude": "4.4935743",
-    "thumbnail_url": ""
-  },
-  {
     "id": 36817,
     "name": "Leiden Kooilaan",
     "latitude": "52.1630375",
     "longitude": "4.5063281",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 36821,
+    "name": "Leiden Mauritsstraat",
+    "latitude": "52.1645375",
+    "longitude": "4.4978281",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29557,
+    "name": "Bio Science Park",
+    "latitude": "52.1664702",
+    "longitude": "4.4595661",
     "thumbnail_url": ""
   },
   {
@@ -298,6 +291,13 @@
     "name": "Basalt",
     "latitude": "52.1705307",
     "longitude": "4.468598",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 36788,
+    "name": "Leiden Opaalstraat",
+    "latitude": "52.1569597",
+    "longitude": "4.4662194",
     "thumbnail_url": ""
   },
   {
@@ -357,6 +357,20 @@
     "thumbnail_url": ""
   },
   {
+    "id": 31006,
+    "name": "Lammenschans",
+    "latitude": "52.1471642",
+    "longitude": "4.4924297",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 37163,
+    "name": " Betaplein",
+    "latitude": "52.1456606",
+    "longitude": "4.4935743",
+    "thumbnail_url": ""
+  },
+  {
     "id": 36811,
     "name": "Leiden J.C. de Rijpstraat",
     "latitude": "52.1600625",
@@ -392,24 +406,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 31006,
-    "name": "Lammenschans",
-    "latitude": "52.1471642",
-    "longitude": "4.4924297",
-    "thumbnail_url": ""
-  },
-  {
     "id": 32355,
     "name": "De Vink Leiden",
     "latitude": "52.1475188",
     "longitude": "4.4561504",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 36788,
-    "name": "Leiden Opaalstraat",
-    "latitude": "52.1569597",
-    "longitude": "4.4662194",
     "thumbnail_url": ""
   },
   {
@@ -840,13 +840,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29402,
-    "name": "Marktplein",
-    "latitude": "52.2017539",
-    "longitude": "4.4095558",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29481,
     "name": "Torenvlietslaan",
     "latitude": "52.1745127",
@@ -893,6 +886,13 @@
     "name": "Bibliotheek Katwijk",
     "latitude": "52.2010344",
     "longitude": "4.3969628",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29402,
+    "name": "Marktplein",
+    "latitude": "52.2017539",
+    "longitude": "4.4095558",
     "thumbnail_url": ""
   },
   {

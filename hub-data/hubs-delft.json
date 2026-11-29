@@ -98,24 +98,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 32155,
-    "name": "Professor Schermerhornstraat",
-    "latitude": "52.007334",
-    "longitude": "4.3677901",
-    "thumbnail_url": ""
-  },
-  {
     "id": 32192,
     "name": "Buitenwatersloot",
     "latitude": "52.0087424",
     "longitude": "4.3544333",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32127,
-    "name": "Jumbo Buitenhof",
-    "latitude": "51.9875711",
-    "longitude": "4.3457418",
     "thumbnail_url": ""
   },
   {
@@ -147,13 +133,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 31611,
-    "name": "Station Delft Campus",
-    "latitude": "51.9904624",
-    "longitude": "4.3653709",
-    "thumbnail_url": ""
-  },
-  {
     "id": 32204,
     "name": "Hugo de Grootstraat 1",
     "latitude": "52.0081545",
@@ -172,6 +151,13 @@
     "name": "Kringloop Delft Ruiven",
     "latitude": "51.9842741",
     "longitude": "4.377845",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32155,
+    "name": "Professor Schermerhornstraat",
+    "latitude": "52.007334",
+    "longitude": "4.3677901",
     "thumbnail_url": ""
   },
   {
@@ -210,13 +196,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 32207,
-    "name": "Hof van Delftlaan",
-    "latitude": "52.0120064",
-    "longitude": "4.3477213",
-    "thumbnail_url": ""
-  },
-  {
     "id": 32166,
     "name": "Politiebureau Delft",
     "latitude": "52.0032638",
@@ -252,10 +231,31 @@
     "thumbnail_url": ""
   },
   {
+    "id": 32207,
+    "name": "Hof van Delftlaan",
+    "latitude": "52.0120064",
+    "longitude": "4.3477213",
+    "thumbnail_url": ""
+  },
+  {
     "id": 32148,
     "name": "Nieuwe Haven",
     "latitude": "51.9991044",
     "longitude": "4.3682831",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32179,
+    "name": "Coenderstraat 4",
+    "latitude": "52.0064934",
+    "longitude": "4.3555289",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32141,
+    "name": "Korvezeestraat 2",
+    "latitude": "51.9969204",
+    "longitude": "4.3720427",
     "thumbnail_url": ""
   },
   {
@@ -266,10 +266,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 32179,
-    "name": "Coenderstraat 4",
-    "latitude": "52.0064934",
-    "longitude": "4.3555289",
+    "id": 31611,
+    "name": "Station Delft Campus",
+    "latitude": "51.9904624",
+    "longitude": "4.3653709",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32127,
+    "name": "Jumbo Buitenhof",
+    "latitude": "51.9875711",
+    "longitude": "4.3457418",
     "thumbnail_url": ""
   },
   {
@@ -312,13 +319,6 @@
     "name": "Lidl Ravelstraat",
     "latitude": "51.9958967",
     "longitude": "4.3417149",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32141,
-    "name": "Korvezeestraat 2",
-    "latitude": "51.9969204",
-    "longitude": "4.3720427",
     "thumbnail_url": ""
   },
   {
