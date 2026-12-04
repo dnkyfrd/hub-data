@@ -9,7 +9,7 @@ Fetches public hub data from the Donkey Republic Stables API for each configured
 | `hubs-<name>.json` | `fetch-json.js` | Every hub for that city, one file per `name` in the `cities` array. |
 | `hubs-cities.json` | `build-cities.js` | One row per city (`id`, `name`, `latitude`, `longitude`, `country_code`) — the city list the website reads. |
 
-`hubs-cities.json` was hand-maintained until September 2026 and had drifted out of sync, so newer cities (Helsinki, Oulu, Skive, Düsseldorf, Rotterdam, the Ruhrgebiet, …) were missing from it. `build-cities.js` now keeps it current.
+`hubs-cities.json` was hand-maintained until September 2026 and had drifted out of sync, so newer cities (Helsinki, Oulu, Skive, Düsseldorf, the Ruhrgebiet, …) were missing from it. `build-cities.js` now keeps it current.
 
 ## GitHub automation
 
