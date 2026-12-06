@@ -1,12 +1,5 @@
 [
   {
-    "id": 19644,
-    "name": "Bøsbrovej 47",
-    "latitude": "56.4446312",
-    "longitude": "10.0386913",
-    "thumbnail_url": ""
-  },
-  {
     "id": 19558,
     "name": "Torvegade 19",
     "latitude": "56.4594141",
@@ -49,10 +42,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 19653,
-    "name": "sprogcenter vestergade",
-    "latitude": "56.4612285",
-    "longitude": "10.0291788",
+    "id": 19644,
+    "name": "Bøsbrovej 47",
+    "latitude": "56.4446312",
+    "longitude": "10.0386913",
     "thumbnail_url": ""
   },
   {
@@ -70,10 +63,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 19524,
-    "name": "Randers Busterminalen 1",
-    "latitude": "56.4587035",
-    "longitude": "10.0390379",
+    "id": 19653,
+    "name": "sprogcenter vestergade",
+    "latitude": "56.4612285",
+    "longitude": "10.0291788",
     "thumbnail_url": ""
   },
   {
@@ -109,6 +102,13 @@
     "name": "Kristrup Stadion",
     "latitude": "56.4442124",
     "longitude": "10.0503032",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 19524,
+    "name": "Randers Busterminalen 1",
+    "latitude": "56.4587035",
+    "longitude": "10.0390379",
     "thumbnail_url": ""
   },
   {
@@ -168,13 +168,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 19502,
-    "name": "Central Station ",
-    "latitude": "56.4618859",
-    "longitude": "10.023177",
-    "thumbnail_url": ""
-  },
-  {
     "id": 20310,
     "name": "Haveforeningen Venezuela",
     "latitude": "56.4636237",
@@ -231,6 +224,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 19502,
+    "name": "Central Station ",
+    "latitude": "56.4618859",
+    "longitude": "10.023177",
+    "thumbnail_url": ""
+  },
+  {
     "id": 19571,
     "name": "Dansk Revision",
     "latitude": "56.455439",
@@ -238,17 +238,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 24002,
-    "name": "ABC Lavpris",
-    "latitude": "56.4743436",
-    "longitude": "10.0113793",
-    "thumbnail_url": ""
-  },
-  {
     "id": 19580,
     "name": "Gammel Hadsundvej",
     "latitude": "56.4649171",
     "longitude": "10.0435215",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 24002,
+    "name": "ABC Lavpris",
+    "latitude": "56.4743436",
+    "longitude": "10.0113793",
     "thumbnail_url": ""
   },
   {

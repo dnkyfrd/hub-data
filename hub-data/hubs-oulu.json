@@ -1,12 +1,5 @@
 [
   {
-    "id": 35501,
-    "name": "Toppila Supermarket",
-    "latitude": "65.0357841",
-    "longitude": "25.4394899",
-    "thumbnail_url": ""
-  },
-  {
     "id": 34827,
     "name": "Hollihaan puisto",
     "latitude": "65.0093611",
@@ -18,13 +11,6 @@
     "name": "Otto Karhin puisto",
     "latitude": "65.0126338",
     "longitude": "25.4756048",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 34832,
-    "name": "Mannerheimin puisto",
-    "latitude": "65.0100076",
-    "longitude": "25.4677043",
     "thumbnail_url": ""
   },
   {
@@ -42,10 +28,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 34832,
+    "name": "Mannerheimin puisto",
+    "latitude": "65.0100076",
+    "longitude": "25.4677043",
+    "thumbnail_url": ""
+  },
+  {
     "id": 34858,
     "name": "Nallikari",
     "latitude": "65.0285408",
     "longitude": "25.4153138",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35501,
+    "name": "Toppila Supermarket",
+    "latitude": "65.0357841",
+    "longitude": "25.4394899",
     "thumbnail_url": ""
   },
   {

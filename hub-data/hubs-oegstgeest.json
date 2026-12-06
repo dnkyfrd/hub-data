@@ -231,6 +231,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 36794,
+    "name": "Leiden Kennedylaan II",
+    "latitude": "52.1411875",
+    "longitude": "4.4713594",
+    "thumbnail_url": ""
+  },
+  {
     "id": 36821,
     "name": "Leiden Mauritsstraat",
     "latitude": "52.1645375",
@@ -238,24 +245,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29557,
-    "name": "Bio Science Park",
-    "latitude": "52.1664702",
-    "longitude": "4.4595661",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29502,
     "name": "LVV Lugdunum",
     "latitude": "52.174634",
     "longitude": "4.4849702",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 36799,
-    "name": "Leiden Van der Waalstraat",
-    "latitude": "52.1490375",
-    "longitude": "4.4943594",
     "thumbnail_url": ""
   },
   {
@@ -280,13 +273,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 35536,
-    "name": "Bargelaan Leiden Central",
-    "latitude": "52.1661979",
-    "longitude": "4.4800498",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29533,
     "name": "Basalt",
     "latitude": "52.1705307",
@@ -298,13 +284,6 @@
     "name": "Leiden Opaalstraat",
     "latitude": "52.1569597",
     "longitude": "4.4662194",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 37366,
-    "name": "Dahlialaan 3",
-    "latitude": "52.1900581",
-    "longitude": "4.4729597",
     "thumbnail_url": ""
   },
   {
@@ -322,10 +301,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 37366,
+    "name": "Dahlialaan 3",
+    "latitude": "52.1900581",
+    "longitude": "4.4729597",
+    "thumbnail_url": ""
+  },
+  {
     "id": 29549,
     "name": "Leidsche Hogeschool",
     "latitude": "52.1668436",
     "longitude": "4.4723327",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29557,
+    "name": "Bio Science Park",
+    "latitude": "52.1664702",
+    "longitude": "4.4595661",
     "thumbnail_url": ""
   },
   {
@@ -371,6 +364,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 35536,
+    "name": "Bargelaan Leiden Central",
+    "latitude": "52.1661979",
+    "longitude": "4.4800498",
+    "thumbnail_url": ""
+  },
+  {
     "id": 36811,
     "name": "Leiden J.C. de Rijpstraat",
     "latitude": "52.1600625",
@@ -389,6 +389,13 @@
     "name": "Maresingel",
     "latitude": "52.1646603",
     "longitude": "4.4989083",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 36799,
+    "name": "Leiden Van der Waalstraat",
+    "latitude": "52.1490375",
+    "longitude": "4.4943594",
     "thumbnail_url": ""
   },
   {
@@ -424,13 +431,6 @@
     "name": "Verbeekstraat",
     "latitude": "52.1640996",
     "longitude": "4.4656715",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 36794,
-    "name": "Leiden Kennedylaan II",
-    "latitude": "52.1411875",
-    "longitude": "4.4713594",
     "thumbnail_url": ""
   },
   {
@@ -665,17 +665,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29491,
-    "name": "Frederiksoord",
-    "latitude": "52.1850524",
-    "longitude": "4.4479595",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29483,
     "name": "Fietsenstalling Dorpsweide",
     "latitude": "52.1775666",
     "longitude": "4.442766",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29414,
+    "name": "Boulevard 4",
+    "latitude": "52.2072153",
+    "longitude": "4.3959548",
     "thumbnail_url": ""
   },
   {
@@ -742,10 +742,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29414,
-    "name": "Boulevard 4",
-    "latitude": "52.2072153",
-    "longitude": "4.3959548",
+    "id": 29491,
+    "name": "Frederiksoord",
+    "latitude": "52.1850524",
+    "longitude": "4.4479595",
     "thumbnail_url": ""
   },
   {
@@ -802,13 +802,6 @@
     "name": "Vuurbaakplein",
     "latitude": "52.2003938",
     "longitude": "4.3909372",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29409,
-    "name": "Action",
-    "latitude": "52.2042884",
-    "longitude": "4.3985669",
     "thumbnail_url": ""
   },
   {
@@ -1040,6 +1033,13 @@
     "name": "Rederijstraat ",
     "latitude": "52.2045935",
     "longitude": "4.4100093",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29409,
+    "name": "Action",
+    "latitude": "52.2042884",
+    "longitude": "4.3985669",
     "thumbnail_url": ""
   },
   {
