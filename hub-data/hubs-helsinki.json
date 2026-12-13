@@ -7,13 +7,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 35845,
-    "name": "Helsinginkatu 4",
-    "latitude": "60.187452",
-    "longitude": "24.959512",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35685,
     "name": "Urho Kekkosen katu 2",
     "latitude": "60.16905",
@@ -25,13 +18,6 @@
     "name": "Yrjönkatu 9",
     "latitude": "60.1660859",
     "longitude": "24.9416199",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35973,
-    "name": "Nordenskiöldinkatu 22",
-    "latitude": "60.193017",
-    "longitude": "24.931491",
     "thumbnail_url": ""
   },
   {
@@ -91,10 +77,31 @@
     "thumbnail_url": ""
   },
   {
+    "id": 35845,
+    "name": "Helsinginkatu 4",
+    "latitude": "60.187452",
+    "longitude": "24.959512",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35787,
+    "name": "Laivasillankatu - Ehrenströmintie",
+    "latitude": "60.160916",
+    "longitude": "24.956339",
+    "thumbnail_url": ""
+  },
+  {
     "id": 35619,
     "name": "Hernesaarenranta 3",
     "latitude": "60.152217",
     "longitude": "24.929796",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35973,
+    "name": "Nordenskiöldinkatu 22",
+    "latitude": "60.193017",
+    "longitude": "24.931491",
     "thumbnail_url": ""
   },
   {
@@ -123,13 +130,6 @@
     "name": "Eteläinen Hesperiankatu 26",
     "latitude": "60.176495",
     "longitude": "24.92176",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35787,
-    "name": "Laivasillankatu - Ehrenströmintie",
-    "latitude": "60.160916",
-    "longitude": "24.956339",
     "thumbnail_url": ""
   },
   {
@@ -280,13 +280,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 35675,
-    "name": "Töölönkatu 15",
-    "latitude": "60.17717",
-    "longitude": "24.92869",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35832,
     "name": "Mannerheimintie 6",
     "latitude": "60.166987",
@@ -298,13 +291,6 @@
     "name": "Runeberginkatu 21",
     "latitude": "60.171035",
     "longitude": "24.925027",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35851,
-    "name": "Triplan edusta",
-    "latitude": "60.1983",
-    "longitude": "24.932538",
     "thumbnail_url": ""
   },
   {
@@ -375,13 +361,6 @@
     "name": "Hermannin rantatie, (metron alla)",
     "latitude": "60.187136",
     "longitude": "24.97678",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35730,
-    "name": "Vironkatu 11",
-    "latitude": "60.172319",
-    "longitude": "24.953583",
     "thumbnail_url": ""
   },
   {
@@ -553,6 +532,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 35851,
+    "name": "Triplan edusta",
+    "latitude": "60.1983",
+    "longitude": "24.932538",
+    "thumbnail_url": ""
+  },
+  {
     "id": 35731,
     "name": "Pohjoisranta 2",
     "latitude": "60.169958",
@@ -578,6 +564,13 @@
     "name": "Telakkakatu 4",
     "latitude": "60.156738",
     "longitude": "24.933701",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35730,
+    "name": "Vironkatu 11",
+    "latitude": "60.172319",
+    "longitude": "24.953583",
     "thumbnail_url": ""
   },
   {
@@ -1621,6 +1614,13 @@
     "name": "A. I. Virtasen aukio",
     "latitude": "60.205459",
     "longitude": "24.9626498",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35675,
+    "name": "Töölönkatu 15",
+    "latitude": "60.17717",
+    "longitude": "24.92869",
     "thumbnail_url": ""
   },
   {

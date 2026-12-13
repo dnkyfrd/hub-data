@@ -14,10 +14,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29511,
-    "name": "Dorpstraat Oegstgeest",
-    "latitude": "52.1896871",
-    "longitude": "4.4672374",
+    "id": 29490,
+    "name": "LIDL Boerhaaveplein",
+    "latitude": "52.1915051",
+    "longitude": "4.4756063",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29569,
+    "name": "Corpus Hilton",
+    "latitude": "52.1702991",
+    "longitude": "4.4531188",
     "thumbnail_url": ""
   },
   {
@@ -28,10 +35,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29490,
-    "name": "LIDL Boerhaaveplein",
-    "latitude": "52.1915051",
-    "longitude": "4.4756063",
+    "id": 29511,
+    "name": "Dorpstraat Oegstgeest",
+    "latitude": "52.1896871",
+    "longitude": "4.4672374",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29517,
+    "name": "De Kempenaerstraat ",
+    "latitude": "52.1775582",
+    "longitude": "4.4670869",
     "thumbnail_url": ""
   },
   {
@@ -70,13 +84,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29569,
-    "name": "Corpus Hilton",
-    "latitude": "52.1702991",
-    "longitude": "4.4531188",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29525,
     "name": "Curium 2",
     "latitude": "52.1721083",
@@ -95,13 +102,6 @@
     "name": "Zwembad Poelmeer",
     "latitude": "52.1840542",
     "longitude": "4.4865418",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29517,
-    "name": "De Kempenaerstraat ",
-    "latitude": "52.1775582",
-    "longitude": "4.4670869",
     "thumbnail_url": ""
   },
   {
@@ -189,6 +189,20 @@
     "thumbnail_url": ""
   },
   {
+    "id": 36817,
+    "name": "Leiden Kooilaan",
+    "latitude": "52.1630375",
+    "longitude": "4.5063281",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 37363,
+    "name": "Hazenboslaan 2",
+    "latitude": "52.1857023",
+    "longitude": "4.4780951",
+    "thumbnail_url": ""
+  },
+  {
     "id": 29535,
     "name": "Albinusweg",
     "latitude": "52.1701244",
@@ -203,13 +217,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 37363,
-    "name": "Hazenboslaan 2",
-    "latitude": "52.1857023",
-    "longitude": "4.4780951",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29927,
     "name": "Museum Marinevliegkamp",
     "latitude": "52.1747519",
@@ -221,13 +228,6 @@
     "name": "Bodegraven Kerkstraat",
     "latitude": "52.08542",
     "longitude": "4.74617",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 36817,
-    "name": "Leiden Kooilaan",
-    "latitude": "52.1630375",
-    "longitude": "4.5063281",
     "thumbnail_url": ""
   },
   {
@@ -315,13 +315,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29557,
-    "name": "Bio Science Park",
-    "latitude": "52.1664702",
-    "longitude": "4.4595661",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29536,
     "name": "Gorlaeus Laboratorium",
     "latitude": "52.1697131",
@@ -364,10 +357,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 35536,
-    "name": "Bargelaan Leiden Central",
-    "latitude": "52.1661979",
-    "longitude": "4.4800498",
+    "id": 29557,
+    "name": "Bio Science Park",
+    "latitude": "52.1664702",
+    "longitude": "4.4595661",
     "thumbnail_url": ""
   },
   {
@@ -375,6 +368,13 @@
     "name": "Leiden J.C. de Rijpstraat",
     "latitude": "52.1600625",
     "longitude": "4.5096094",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35536,
+    "name": "Bargelaan Leiden Central",
+    "latitude": "52.1661979",
+    "longitude": "4.4800498",
     "thumbnail_url": ""
   },
   {
@@ -651,6 +651,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 29414,
+    "name": "Boulevard 4",
+    "latitude": "52.2072153",
+    "longitude": "4.3959548",
+    "thumbnail_url": ""
+  },
+  {
     "id": 37125,
     "name": "Valkenburg oost",
     "latitude": "52.1736257",
@@ -669,13 +676,6 @@
     "name": "Fietsenstalling Dorpsweide",
     "latitude": "52.1775666",
     "longitude": "4.442766",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29414,
-    "name": "Boulevard 4",
-    "latitude": "52.2072153",
-    "longitude": "4.3959548",
     "thumbnail_url": ""
   },
   {
@@ -742,13 +742,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29491,
-    "name": "Frederiksoord",
-    "latitude": "52.1850524",
-    "longitude": "4.4479595",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29465,
     "name": "Wibra Rijnstraat",
     "latitude": "52.1950572",
@@ -781,6 +774,13 @@
     "name": "Sportlaan Katwijk",
     "latitude": "52.1951895",
     "longitude": "4.3872437",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29491,
+    "name": "Frederiksoord",
+    "latitude": "52.1850524",
+    "longitude": "4.4479595",
     "thumbnail_url": ""
   },
   {

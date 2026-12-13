@@ -1,19 +1,5 @@
 [
   {
-    "id": 4139,
-    "name": "Viby Centret",
-    "latitude": "56.1292665",
-    "longitude": "10.1624367",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35071,
-    "name": "Aarhus University Geologisk Institut",
-    "latitude": "56.1630382",
-    "longitude": "10.2097894",
-    "thumbnail_url": ""
-  },
-  {
     "id": 4342,
     "name": "Rowing Club, Risskov",
     "latitude": "56.1904986",
@@ -28,13 +14,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3871,
-    "name": "Jægergårdsgade/Netto",
-    "latitude": "56.1481169",
-    "longitude": "10.200945",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35100,
     "name": "Tåsingegade",
     "latitude": "56.1725736",
@@ -42,10 +21,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 15751,
-    "name": "Highlanders Bar",
-    "latitude": "56.154145",
-    "longitude": "10.210979",
+    "id": 4517,
+    "name": "Havenes Fiskerhus",
+    "latitude": "56.1654098",
+    "longitude": "10.2189102",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35488,
+    "name": "badminton klub",
+    "latitude": "56.1368071",
+    "longitude": "10.188661",
     "thumbnail_url": ""
   },
   {
@@ -56,31 +42,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4891,
-    "name": "Deer Park Main Entrance",
-    "latitude": "56.12309",
-    "longitude": "10.2186745",
+    "id": 3929,
+    "name": "Brenstrupvej_Kiosk 25_Letbanen stop",
+    "latitude": "56.1743591",
+    "longitude": "10.2024344",
     "thumbnail_url": ""
   },
   {
-    "id": 4249,
-    "name": "Marselisborg kajak club",
-    "latitude": "56.1254186",
-    "longitude": "10.2160989",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 13231,
-    "name": "Student Bar_Frederik Nielsens Vej",
-    "latitude": "56.1720026",
-    "longitude": "10.1996111",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 11432,
-    "name": "Snogebæksvej",
-    "latitude": "56.1749607",
-    "longitude": "10.1674732",
+    "id": 3848,
+    "name": "Navitas",
+    "latitude": "56.1585978",
+    "longitude": "10.2147739",
     "thumbnail_url": ""
   },
   {
@@ -91,17 +63,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 3907,
+    "name": "Hjortholmsvej/Østbanen",
+    "latitude": "56.1633098",
+    "longitude": "10.2168265",
+    "thumbnail_url": ""
+  },
+  {
     "id": 35105,
     "name": "Jægergårdsgade 122",
     "latitude": "56.1480608",
     "longitude": "10.2052943",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 17949,
-    "name": "Hotel Guest Apart",
-    "latitude": "56.194174",
-    "longitude": "10.1762075",
     "thumbnail_url": ""
   },
   {
@@ -112,13 +84,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 15767,
-    "name": "Mønsgade 4",
-    "latitude": "56.1577865",
-    "longitude": "10.1948438",
-    "thumbnail_url": ""
-  },
-  {
     "id": 5659,
     "name": "Ørneredevej 7",
     "latitude": "56.1209243",
@@ -126,17 +91,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 34574,
-    "name": "Universitetsbyen",
-    "latitude": "56.1661371",
-    "longitude": "10.210182",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22645,
-    "name": "89 Havn",
-    "latitude": "56.1626129",
-    "longitude": "10.2286882",
+    "id": 4247,
+    "name": "Marselisborg Castle",
+    "latitude": "56.1296593",
+    "longitude": "10.2022363",
     "thumbnail_url": ""
   },
   {
@@ -147,17 +105,45 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3895,
-    "name": "Aarhus University Library",
-    "latitude": "56.1699309",
-    "longitude": "10.199254",
+    "id": 3868,
+    "name": "Jægergårdsgade/Bruuns Galleri",
+    "latitude": "56.1484523",
+    "longitude": "10.2042262",
     "thumbnail_url": ""
   },
   {
-    "id": 4516,
-    "name": "Mariane Thomsens Gade, Apartments",
-    "latitude": "56.1657958",
-    "longitude": "10.2292036",
+    "id": 34574,
+    "name": "Universitetsbyen",
+    "latitude": "56.1661371",
+    "longitude": "10.210182",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 6256,
+    "name": "Søren Frichs Vej 53",
+    "latitude": "56.1500007",
+    "longitude": "10.1685219",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4255,
+    "name": "Brabrand Football Oval",
+    "latitude": "56.1502206",
+    "longitude": "10.1179737",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4249,
+    "name": "Marselisborg kajak club",
+    "latitude": "56.1254186",
+    "longitude": "10.2160989",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 34810,
+    "name": "VinDanmark",
+    "latitude": "56.1632907",
+    "longitude": "10.2193256",
     "thumbnail_url": ""
   },
   {
@@ -168,10 +154,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4247,
-    "name": "Marselisborg Castle",
-    "latitude": "56.1296593",
-    "longitude": "10.2022363",
+    "id": 4139,
+    "name": "Viby Centret",
+    "latitude": "56.1292665",
+    "longitude": "10.1624367",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 7567,
+    "name": "Silkeborgvej/Ennova",
+    "latitude": "56.156047",
+    "longitude": "10.1836543",
     "thumbnail_url": ""
   },
   {
@@ -196,10 +189,31 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3844,
-    "name": "Aarhus Theatre/Cafe Hack",
-    "latitude": "56.1562462",
-    "longitude": "10.2111507",
+    "id": 4336,
+    "name": "Tordenskjoldsgade",
+    "latitude": "56.170725",
+    "longitude": "10.2162022",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35071,
+    "name": "Aarhus University Geologisk Institut",
+    "latitude": "56.1630382",
+    "longitude": "10.2097894",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 34482,
+    "name": "Cafe Bistro Stuen TV",
+    "latitude": "56.1496886",
+    "longitude": "10.2123492",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 13231,
+    "name": "Student Bar_Frederik Nielsens Vej",
+    "latitude": "56.1720026",
+    "longitude": "10.1996111",
     "thumbnail_url": ""
   },
   {
@@ -210,10 +224,66 @@
     "thumbnail_url": ""
   },
   {
+    "id": 3842,
+    "name": "Normal/Waxies",
+    "latitude": "56.1560067",
+    "longitude": "10.2064916",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4346,
+    "name": "Corner Bus Station",
+    "latitude": "56.1515931",
+    "longitude": "10.2080718",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3874,
+    "name": "Sct. Pauls Kirke",
+    "latitude": "56.1458477",
+    "longitude": "10.2041886",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 15767,
+    "name": "Mønsgade 4",
+    "latitude": "56.1577865",
+    "longitude": "10.1948438",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 17949,
+    "name": "Hotel Guest Apart",
+    "latitude": "56.194174",
+    "longitude": "10.1762075",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 23842,
+    "name": "Thomas Koppels Gade",
+    "latitude": "56.1518977",
+    "longitude": "10.1887984",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4971,
+    "name": "Silkeborgvej 96",
+    "latitude": "56.1564415",
+    "longitude": "10.1812738",
+    "thumbnail_url": ""
+  },
+  {
     "id": 35103,
     "name": "Ceresbyen 36",
     "latitude": "56.1563351",
     "longitude": "10.1911611",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 15467,
+    "name": "Rema 1000 Søren Frichs Vej",
+    "latitude": "56.1526959",
+    "longitude": "10.1862181",
     "thumbnail_url": ""
   },
   {
@@ -238,17 +308,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 6219,
-    "name": "Stadion Allé/Marselis blvd",
-    "latitude": "56.1406417",
-    "longitude": "10.1949678",
+    "id": 4891,
+    "name": "Deer Park Main Entrance",
+    "latitude": "56.12309",
+    "longitude": "10.2186745",
     "thumbnail_url": ""
   },
   {
-    "id": 3827,
-    "name": "Dokk1_1",
-    "latitude": "56.1530159",
-    "longitude": "10.2126878",
+    "id": 3895,
+    "name": "Aarhus University Library",
+    "latitude": "56.1699309",
+    "longitude": "10.199254",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3873,
+    "name": "Bruuns Gade/Føtex",
+    "latitude": "56.1466697",
+    "longitude": "10.2039834",
     "thumbnail_url": ""
   },
   {
@@ -273,13 +350,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4255,
-    "name": "Brabrand Football Oval",
-    "latitude": "56.1502206",
-    "longitude": "10.1179737",
-    "thumbnail_url": ""
-  },
-  {
     "id": 34855,
     "name": "Aarhus Musikskole",
     "latitude": "56.1532785",
@@ -294,10 +364,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3862,
-    "name": "Aarhus Rutebilstation",
-    "latitude": "56.1519179",
-    "longitude": "10.2103436",
+    "id": 4998,
+    "name": "Daugbjergvej 17",
+    "latitude": "56.1550546",
+    "longitude": "10.1839198",
     "thumbnail_url": ""
   },
   {
@@ -322,10 +392,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3920,
-    "name": "Rosensgade",
-    "latitude": "56.1576267",
-    "longitude": "10.2106168",
+    "id": 4996,
+    "name": "Fitness World, Nørrebrogade",
+    "latitude": "56.1635485",
+    "longitude": "10.2104509",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4358,
+    "name": "Netto, Vestre Ringgade",
+    "latitude": "56.1547326",
+    "longitude": "10.1824531",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22021,
+    "name": "Arkitektskolen Aarhus",
+    "latitude": "56.1531588",
+    "longitude": "10.1914726",
     "thumbnail_url": ""
   },
   {
@@ -336,10 +420,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 3931,
+    "name": "Randersvej/Hasle Ringvej (Nord)",
+    "latitude": "56.1825521",
+    "longitude": "10.1964437",
+    "thumbnail_url": ""
+  },
+  {
     "id": 34913,
     "name": "Fredrik Nielsen's Vej",
     "latitude": "56.1716353",
     "longitude": "10.2006132",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 22628,
+    "name": "DR Vejret",
+    "latitude": "56.1539823",
+    "longitude": "10.2135837",
     "thumbnail_url": ""
   },
   {
@@ -350,10 +448,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3923,
-    "name": "Mindebrogade",
-    "latitude": "56.1543236",
-    "longitude": "10.2118497",
+    "id": 18386,
+    "name": "Emil Betts Passage 7",
+    "latitude": "56.1574083",
+    "longitude": "10.2054903",
     "thumbnail_url": ""
   },
   {
@@ -364,13 +462,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3878,
-    "name": "Frederiks Alle-Apotek",
-    "latitude": "56.1461425",
-    "longitude": "10.1930125",
-    "thumbnail_url": ""
-  },
-  {
     "id": 4515,
     "name": "Ølandsgade",
     "latitude": "56.1613719",
@@ -378,24 +469,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3888,
-    "name": "Vesterbro Torv",
-    "latitude": "56.1582849",
-    "longitude": "10.1986488",
+    "id": 6219,
+    "name": "Stadion Allé/Marselis blvd",
+    "latitude": "56.1406417",
+    "longitude": "10.1949678",
     "thumbnail_url": ""
   },
   {
-    "id": 3852,
-    "name": "Åboulevarden/Huj",
-    "latitude": "56.1561933",
-    "longitude": "10.2039097",
+    "id": 3870,
+    "name": "Frederiks Alle/Føtex",
+    "latitude": "56.150665",
+    "longitude": "10.199221",
     "thumbnail_url": ""
   },
   {
-    "id": 4996,
-    "name": "Fitness World, Nørrebrogade",
-    "latitude": "56.1635485",
-    "longitude": "10.2104509",
+    "id": 5014,
+    "name": "Netto, Skovvejen",
+    "latitude": "56.1644348",
+    "longitude": "10.2169257",
     "thumbnail_url": ""
   },
   {
@@ -406,10 +497,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 34810,
-    "name": "VinDanmark",
-    "latitude": "56.1632907",
-    "longitude": "10.2193256",
+    "id": 22645,
+    "name": "89 Havn",
+    "latitude": "56.1626129",
+    "longitude": "10.2286882",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3888,
+    "name": "Vesterbro Torv",
+    "latitude": "56.1582849",
+    "longitude": "10.1986488",
     "thumbnail_url": ""
   },
   {
@@ -434,13 +532,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4517,
-    "name": "Havenes Fiskerhus",
-    "latitude": "56.1654098",
-    "longitude": "10.2189102",
-    "thumbnail_url": ""
-  },
-  {
     "id": 6475,
     "name": "Kildegården 14",
     "latitude": "56.1414006",
@@ -455,10 +546,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 35488,
-    "name": "badminton klub",
-    "latitude": "56.1368071",
-    "longitude": "10.188661",
+    "id": 3923,
+    "name": "Mindebrogade",
+    "latitude": "56.1543236",
+    "longitude": "10.2118497",
     "thumbnail_url": ""
   },
   {
@@ -476,10 +567,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 34566,
-    "name": "Tordenskjoldsgade 19",
-    "latitude": "56.170362",
-    "longitude": "10.2159347",
+    "id": 3852,
+    "name": "Åboulevarden/Huj",
+    "latitude": "56.1561933",
+    "longitude": "10.2039097",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3920,
+    "name": "Rosensgade",
+    "latitude": "56.1576267",
+    "longitude": "10.2106168",
     "thumbnail_url": ""
   },
   {
@@ -497,13 +595,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 6694,
-    "name": "Magasin",
-    "latitude": "56.1571583",
-    "longitude": "10.2070314",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35046,
     "name": "Frederiksberg Stadion",
     "latitude": "56.1425824",
@@ -518,31 +609,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 8116,
-    "name": "Nørregade 46",
-    "latitude": "56.1604293",
-    "longitude": "10.2078373",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35051,
     "name": "Herluf Trolles Gade 40",
     "latitude": "56.1727765",
     "longitude": "10.2168912",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 17706,
-    "name": "Smovs",
-    "latitude": "56.1514421",
-    "longitude": "10.1848019",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4360,
-    "name": "Carl Blochs Gade, Apartments",
-    "latitude": "56.1525743",
-    "longitude": "10.1895853",
     "thumbnail_url": ""
   },
   {
@@ -553,17 +623,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3857,
-    "name": "Østergade/Jyske Bank",
-    "latitude": "56.1544566",
-    "longitude": "10.2047022",
+    "id": 5698,
+    "name": "Aarhus Swimming Pool",
+    "latitude": "56.1439751",
+    "longitude": "10.1961618",
     "thumbnail_url": ""
   },
   {
-    "id": 6256,
-    "name": "Søren Frichs Vej 53",
-    "latitude": "56.1500007",
-    "longitude": "10.1685219",
+    "id": 4516,
+    "name": "Mariane Thomsens Gade, Apartments",
+    "latitude": "56.1657958",
+    "longitude": "10.2292036",
     "thumbnail_url": ""
   },
   {
@@ -571,27 +641,6 @@
     "name": "Aarhus University/Nørrebrogade",
     "latitude": "56.1703791",
     "longitude": "10.2051555",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 3841,
-    "name": "Salling",
-    "latitude": "56.1540727",
-    "longitude": "10.2066444",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 34845,
-    "name": "Guldsmedgade 24",
-    "latitude": "56.1590784",
-    "longitude": "10.207702",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 5141,
-    "name": "Regenburgsgade 15",
-    "latitude": "56.1571309",
-    "longitude": "10.1845515",
     "thumbnail_url": ""
   },
   {
@@ -609,31 +658,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 5355,
+    "name": "Tietgens Pl.",
+    "latitude": "56.1448109",
+    "longitude": "10.2040045",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4347,
+    "name": "Escapist",
+    "latitude": "56.1584156",
+    "longitude": "10.2025913",
+    "thumbnail_url": ""
+  },
+  {
     "id": 6554,
     "name": "Sports complex Risskov",
     "latitude": "56.1947277",
     "longitude": "10.2470269",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 6918,
-    "name": "Åboulevarden 41",
-    "latitude": "56.1566316",
-    "longitude": "10.2067441",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 5014,
-    "name": "Netto, Skovvejen",
-    "latitude": "56.1644348",
-    "longitude": "10.2169257",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 21803,
-    "name": "Søren Frichs Vej 27",
-    "latitude": "56.1508491",
-    "longitude": "10.170837",
     "thumbnail_url": ""
   },
   {
@@ -651,10 +693,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 15890,
-    "name": "Søren Frichs Vej 59",
-    "latitude": "56.1501288",
-    "longitude": "10.1655742",
+    "id": 16236,
+    "name": "Jægergårdsgade 154",
+    "latitude": "56.1482509",
+    "longitude": "10.209979",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3841,
+    "name": "Salling",
+    "latitude": "56.1540727",
+    "longitude": "10.2066444",
     "thumbnail_url": ""
   },
   {
@@ -665,31 +714,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 22021,
-    "name": "Arkitektskolen Aarhus",
-    "latitude": "56.1531588",
-    "longitude": "10.1914726",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 34850,
-    "name": "Fiskergade 3",
-    "latitude": "56.156143",
-    "longitude": "10.2071444",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 23842,
-    "name": "Thomas Koppels Gade",
-    "latitude": "56.1518977",
-    "longitude": "10.1887984",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35111,
     "name": "Rudolph Wulffs Gade 1",
     "latitude": "56.1406326",
     "longitude": "10.1857762",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3853,
+    "name": "Christiansgade/Memphis Roadhouse",
+    "latitude": "56.1557301",
+    "longitude": "10.2036515",
     "thumbnail_url": ""
   },
   {
@@ -707,24 +742,31 @@
     "thumbnail_url": ""
   },
   {
-    "id": 19720,
-    "name": "Vibyvej slagter",
-    "latitude": "56.149545",
-    "longitude": "10.1567319",
+    "id": 3871,
+    "name": "Jægergårdsgade/Netto",
+    "latitude": "56.1481169",
+    "longitude": "10.200945",
     "thumbnail_url": ""
   },
   {
-    "id": 3929,
-    "name": "Brenstrupvej_Kiosk 25_Letbanen stop",
-    "latitude": "56.1743591",
-    "longitude": "10.2024344",
+    "id": 16511,
+    "name": "Falstersgade 61",
+    "latitude": "56.1646323",
+    "longitude": "10.1989625",
     "thumbnail_url": ""
   },
   {
-    "id": 34618,
-    "name": "Nørre Alle 86",
-    "latitude": "56.1591176",
-    "longitude": "10.2019684",
+    "id": 3878,
+    "name": "Frederiks Alle-Apotek",
+    "latitude": "56.1461425",
+    "longitude": "10.1930125",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3827,
+    "name": "Dokk1_1",
+    "latitude": "56.1530159",
+    "longitude": "10.2126878",
     "thumbnail_url": ""
   },
   {
@@ -742,10 +784,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 5141,
+    "name": "Regenburgsgade 15",
+    "latitude": "56.1571309",
+    "longitude": "10.1845515",
+    "thumbnail_url": ""
+  },
+  {
     "id": 8587,
     "name": "Børnenes Kontor Harald Jensens Plads",
     "latitude": "56.143387",
     "longitude": "10.1897003",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 15890,
+    "name": "Søren Frichs Vej 59",
+    "latitude": "56.1501288",
+    "longitude": "10.1655742",
     "thumbnail_url": ""
   },
   {
@@ -756,6 +812,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 34879,
+    "name": "Thit Jensen's Gade 10",
+    "latitude": "56.164535",
+    "longitude": "10.2274933",
+    "thumbnail_url": ""
+  },
+  {
     "id": 33298,
     "name": "Dalgas Ave",
     "latitude": "56.1422935",
@@ -763,10 +826,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4346,
-    "name": "Corner Bus Station",
-    "latitude": "56.1515931",
-    "longitude": "10.2080718",
+    "id": 34845,
+    "name": "Guldsmedgade 24",
+    "latitude": "56.1590784",
+    "longitude": "10.207702",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 17706,
+    "name": "Smovs",
+    "latitude": "56.1514421",
+    "longitude": "10.1848019",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3925,
+    "name": "Letbanen Nørreport/Nørregade",
+    "latitude": "56.1617383",
+    "longitude": "10.2119281",
     "thumbnail_url": ""
   },
   {
@@ -777,17 +854,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 5355,
-    "name": "Tietgens Pl.",
-    "latitude": "56.1448109",
-    "longitude": "10.2040045",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 3907,
-    "name": "Hjortholmsvej/Østbanen",
-    "latitude": "56.1633098",
-    "longitude": "10.2168265",
+    "id": 5145,
+    "name": "Læssøegade 45",
+    "latitude": "56.1477654",
+    "longitude": "10.1917998",
     "thumbnail_url": ""
   },
   {
@@ -805,6 +875,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 34566,
+    "name": "Tordenskjoldsgade 19",
+    "latitude": "56.170362",
+    "longitude": "10.2159347",
+    "thumbnail_url": ""
+  },
+  {
     "id": 34488,
     "name": "Frydenlund Centret",
     "latitude": "56.1642113",
@@ -819,17 +896,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3842,
-    "name": "Normal/Waxies",
-    "latitude": "56.1560067",
-    "longitude": "10.2064916",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 5000,
-    "name": "Fakta, Skanderborgvej",
-    "latitude": "56.1427627",
-    "longitude": "10.1865688",
+    "id": 19720,
+    "name": "Vibyvej slagter",
+    "latitude": "56.149545",
+    "longitude": "10.1567319",
     "thumbnail_url": ""
   },
   {
@@ -847,17 +917,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 5000,
+    "name": "Fakta, Skanderborgvej",
+    "latitude": "56.1427627",
+    "longitude": "10.1865688",
+    "thumbnail_url": ""
+  },
+  {
     "id": 34571,
     "name": "Under Building Bike Parking",
     "latitude": "56.1712911",
     "longitude": "10.2122195",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 3845,
-    "name": "Havnegade/Skolegade",
-    "latitude": "56.1561301",
-    "longitude": "10.2129527",
     "thumbnail_url": ""
   },
   {
@@ -868,17 +938,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 3862,
+    "name": "Aarhus Rutebilstation",
+    "latitude": "56.1519179",
+    "longitude": "10.2103436",
+    "thumbnail_url": ""
+  },
+  {
     "id": 34909,
     "name": "Rema 1000 Møllevangs Alle",
     "latitude": "56.1701156",
     "longitude": "10.1851499",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4888,
-    "name": "Harbor Apartments",
-    "latitude": "56.1649047",
-    "longitude": "10.2267641",
     "thumbnail_url": ""
   },
   {
@@ -889,17 +959,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3825,
-    "name": "City Hall Tower",
-    "latitude": "56.1516103",
-    "longitude": "10.2030446",
+    "id": 3884,
+    "name": "Godsbanen_2",
+    "latitude": "56.1537848",
+    "longitude": "10.1956773",
     "thumbnail_url": ""
   },
   {
-    "id": 3868,
-    "name": "Jægergårdsgade/Bruuns Galleri",
-    "latitude": "56.1484523",
-    "longitude": "10.2042262",
+    "id": 13289,
+    "name": "Dokk1 Front",
+    "latitude": "56.1535133",
+    "longitude": "10.2128177",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 21882,
+    "name": "Favilla Studio",
+    "latitude": "56.1528507",
+    "longitude": "10.1931698",
     "thumbnail_url": ""
   },
   {
@@ -907,6 +984,13 @@
     "name": "Fredens Torv",
     "latitude": "56.1540749",
     "longitude": "10.209378",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3845,
+    "name": "Havnegade/Skolegade",
+    "latitude": "56.1561301",
+    "longitude": "10.2129527",
     "thumbnail_url": ""
   },
   {
@@ -924,10 +1008,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 15751,
+    "name": "Highlanders Bar",
+    "latitude": "56.1542006",
+    "longitude": "10.2111419",
+    "thumbnail_url": ""
+  },
+  {
     "id": 3928,
     "name": "Aarhus University_Letbanen stop_Randersvej",
     "latitude": "56.1717824",
     "longitude": "10.2039",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 34629,
+    "name": "Vestergade 41",
+    "latitude": "56.1574956",
+    "longitude": "10.2015205",
     "thumbnail_url": ""
   },
   {
@@ -938,10 +1036,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4520,
-    "name": "Paradisgade 6",
-    "latitude": "56.1601301",
-    "longitude": "10.2098759",
+    "id": 4005,
+    "name": "Skolebakken/Cafe Cross",
+    "latitude": "56.1573216",
+    "longitude": "10.213342",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4888,
+    "name": "Harbor Apartments",
+    "latitude": "56.1649047",
+    "longitude": "10.2267641",
     "thumbnail_url": ""
   },
   {
@@ -952,24 +1057,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3931,
-    "name": "Randersvej/Hasle Ringvej (Nord)",
-    "latitude": "56.1825521",
-    "longitude": "10.1964437",
-    "thumbnail_url": ""
-  },
-  {
     "id": 3858,
     "name": "Mølleparken",
     "latitude": "56.1555679",
     "longitude": "10.1998595",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 3881,
-    "name": "Scandinavian Center/Godsbanen Side",
-    "latitude": "56.1527423",
-    "longitude": "10.1950731",
     "thumbnail_url": ""
   },
   {
@@ -980,24 +1071,24 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3870,
-    "name": "Frederiks Alle/Føtex",
-    "latitude": "56.150665",
-    "longitude": "10.199221",
+    "id": 34846,
+    "name": "Frue Kirkeplads",
+    "latitude": "56.1587192",
+    "longitude": "10.2056202",
     "thumbnail_url": ""
   },
   {
-    "id": 34555,
-    "name": "Graven",
-    "latitude": "56.158632",
-    "longitude": "10.2102574",
+    "id": 3844,
+    "name": "Aarhus Theatre/Cafe Hack",
+    "latitude": "56.1562462",
+    "longitude": "10.2111507",
     "thumbnail_url": ""
   },
   {
-    "id": 21882,
-    "name": "Favilla Studio",
-    "latitude": "56.1528507",
-    "longitude": "10.1931698",
+    "id": 3857,
+    "name": "Østergade/Jyske Bank",
+    "latitude": "56.1544566",
+    "longitude": "10.2047022",
     "thumbnail_url": ""
   },
   {
@@ -1005,6 +1096,13 @@
     "name": "Vestre Strandallé ",
     "latitude": "56.1948737",
     "longitude": "10.2372994",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 34973,
+    "name": "Ester Aggebos Gade 7",
+    "latitude": "56.1664868",
+    "longitude": "10.2258545",
     "thumbnail_url": ""
   },
   {
@@ -1050,13 +1148,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4005,
-    "name": "Skolebakken/Cafe Cross",
-    "latitude": "56.1573216",
-    "longitude": "10.213342",
-    "thumbnail_url": ""
-  },
-  {
     "id": 12709,
     "name": "Guldsmedgade Føtex",
     "latitude": "56.15844",
@@ -1071,13 +1162,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4518,
-    "name": "Harbor Bath, traffic island",
-    "latitude": "56.1644999",
-    "longitude": "10.2239062",
-    "thumbnail_url": ""
-  },
-  {
     "id": 14304,
     "name": "Irma Pedersens Gade ",
     "latitude": "56.1638934",
@@ -1089,20 +1173,6 @@
     "name": "Åboulevarden 45",
     "latitude": "56.1564434",
     "longitude": "10.2058212",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 5464,
-    "name": "Ceres Allé 18",
-    "latitude": "56.1549557",
-    "longitude": "10.1881931",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 16511,
-    "name": "Falstersgade 61",
-    "latitude": "56.1646323",
-    "longitude": "10.1989625",
     "thumbnail_url": ""
   },
   {
@@ -1148,13 +1218,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 13289,
-    "name": "Dokk1 Front",
-    "latitude": "56.1535133",
-    "longitude": "10.2128177",
-    "thumbnail_url": ""
-  },
-  {
     "id": 3869,
     "name": "Banegårdsgade/Nemprint",
     "latitude": "56.1503977",
@@ -1162,17 +1225,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 4358,
-    "name": "Netto, Vestre Ringgade",
-    "latitude": "56.1547326",
-    "longitude": "10.1824531",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4971,
-    "name": "Silkeborgvej 96",
-    "latitude": "56.1564415",
-    "longitude": "10.1812738",
+    "id": 16057,
+    "name": "Pure Gym_Jens Baggesens Vej",
+    "latitude": "56.1699494",
+    "longitude": "10.1933894",
     "thumbnail_url": ""
   },
   {
@@ -1180,6 +1236,13 @@
     "name": "Thunøgade 1A",
     "latitude": "56.1621782",
     "longitude": "10.2078763",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 13374,
+    "name": "Aarhus Central Station ",
+    "latitude": "56.1505612",
+    "longitude": "10.2049348",
     "thumbnail_url": ""
   },
   {
@@ -1204,10 +1267,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 13374,
-    "name": "Aarhus Central Station ",
-    "latitude": "56.1505612",
-    "longitude": "10.2049348",
+    "id": 34618,
+    "name": "Nørre Alle 86",
+    "latitude": "56.1591176",
+    "longitude": "10.2019684",
     "thumbnail_url": ""
   },
   {
@@ -1253,17 +1316,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 8116,
+    "name": "Nørregade 46",
+    "latitude": "56.1604293",
+    "longitude": "10.2078373",
+    "thumbnail_url": ""
+  },
+  {
     "id": 3913,
     "name": "Bernhard Jensens Blvd_1",
     "latitude": "56.1651369",
     "longitude": "10.2243511",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 3848,
-    "name": "Navitas",
-    "latitude": "56.1585978",
-    "longitude": "10.2147739",
     "thumbnail_url": ""
   },
   {
@@ -1288,6 +1351,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 34555,
+    "name": "Graven",
+    "latitude": "56.158632",
+    "longitude": "10.2102574",
+    "thumbnail_url": ""
+  },
+  {
     "id": 12441,
     "name": "Skanderborgvej Island",
     "latitude": "56.1354192",
@@ -1306,13 +1376,6 @@
     "name": "Otto Ruds Gade 57",
     "latitude": "56.1719959",
     "longitude": "10.2135535",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 18386,
-    "name": "Emil Betts Passage 7",
-    "latitude": "56.1574083",
-    "longitude": "10.2054903",
     "thumbnail_url": ""
   },
   {
@@ -1351,10 +1414,45 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3884,
-    "name": "Godsbanen_2",
-    "latitude": "56.1537848",
-    "longitude": "10.1956773",
+    "id": 3881,
+    "name": "Scandinavian Center/Godsbanen Side",
+    "latitude": "56.1527423",
+    "longitude": "10.1950731",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 21803,
+    "name": "Søren Frichs Vej 27",
+    "latitude": "56.1508491",
+    "longitude": "10.170837",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 6694,
+    "name": "Magasin",
+    "latitude": "56.1571583",
+    "longitude": "10.2070314",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4518,
+    "name": "Harbor Bath, traffic island",
+    "latitude": "56.1644999",
+    "longitude": "10.2239062",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4360,
+    "name": "Carl Blochs Gade, Apartments",
+    "latitude": "56.1525743",
+    "longitude": "10.1895853",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 6918,
+    "name": "Åboulevarden 41",
+    "latitude": "56.1566316",
+    "longitude": "10.2067441",
     "thumbnail_url": ""
   },
   {
@@ -1372,13 +1470,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 5698,
-    "name": "Aarhus Swimming Pool",
-    "latitude": "56.1439751",
-    "longitude": "10.1961618",
-    "thumbnail_url": ""
-  },
-  {
     "id": 34881,
     "name": "Janus La Cours Gade",
     "latitude": "56.1574609",
@@ -1390,13 +1481,6 @@
     "name": "Qiagen, Silkeborgvej ",
     "latitude": "56.1574372",
     "longitude": "10.1926695",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 34482,
-    "name": "Cafe Bistro Stuen TV",
-    "latitude": "56.1496886",
-    "longitude": "10.2123492",
     "thumbnail_url": ""
   },
   {
@@ -1421,13 +1505,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3925,
-    "name": "Letbanen Nørreport/Nørregade",
-    "latitude": "56.1617383",
-    "longitude": "10.2119281",
-    "thumbnail_url": ""
-  },
-  {
     "id": 14098,
     "name": "Helga Perdersens Gade",
     "latitude": "56.1658952",
@@ -1442,17 +1519,31 @@
     "thumbnail_url": ""
   },
   {
+    "id": 11432,
+    "name": "Snogebæksvej",
+    "latitude": "56.1749607",
+    "longitude": "10.1674732",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 5464,
+    "name": "Ceres Allé 18",
+    "latitude": "56.1549557",
+    "longitude": "10.1881931",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 4520,
+    "name": "Paradisgade 6",
+    "latitude": "56.1601301",
+    "longitude": "10.2098759",
+    "thumbnail_url": ""
+  },
+  {
     "id": 35114,
     "name": "Strandparken 30",
     "latitude": "56.1440879",
     "longitude": "10.2069338",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4336,
-    "name": "Tordenskjoldsgade",
-    "latitude": "56.170725",
-    "longitude": "10.2162022",
     "thumbnail_url": ""
   },
   {
@@ -1484,13 +1575,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 5145,
-    "name": "Læssøegade 45",
-    "latitude": "56.1477654",
-    "longitude": "10.1917998",
-    "thumbnail_url": ""
-  },
-  {
     "id": 3883,
     "name": "Godsbanen_1",
     "latitude": "56.1543701",
@@ -1498,17 +1582,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 16057,
-    "name": "Pure Gym_Jens Baggesens Vej",
-    "latitude": "56.1699494",
-    "longitude": "10.1933894",
-    "thumbnail_url": ""
-  },
-  {
     "id": 12948,
     "name": "Viby Ringvej/Skanderborgvej",
     "latitude": "56.1287263",
     "longitude": "10.1615594",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 3825,
+    "name": "City Hall Tower",
+    "latitude": "56.1516103",
+    "longitude": "10.2030446",
     "thumbnail_url": ""
   },
   {
@@ -1526,10 +1610,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3874,
-    "name": "Sct. Pauls Kirke",
-    "latitude": "56.1458477",
-    "longitude": "10.2041886",
+    "id": 34850,
+    "name": "Fiskergade 3",
+    "latitude": "56.156143",
+    "longitude": "10.2071444",
     "thumbnail_url": ""
   },
   {
@@ -1554,38 +1638,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 16236,
-    "name": "Jægergårdsgade 154",
-    "latitude": "56.1482509",
-    "longitude": "10.209979",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 34879,
-    "name": "Thit Jensen's Gade 10",
-    "latitude": "56.164535",
-    "longitude": "10.2274933",
-    "thumbnail_url": ""
-  },
-  {
     "id": 36751,
     "name": "Vestervang 7",
     "latitude": "56.1621921",
     "longitude": "10.1947596",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 22628,
-    "name": "DR Vejret",
-    "latitude": "56.1539823",
-    "longitude": "10.2135837",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 34846,
-    "name": "Frue Kirkeplads",
-    "latitude": "56.1587192",
-    "longitude": "10.2056202",
     "thumbnail_url": ""
   },
   {
@@ -1603,24 +1659,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 34629,
-    "name": "Vestergade 41",
-    "latitude": "56.1574956",
-    "longitude": "10.2015205",
-    "thumbnail_url": ""
-  },
-  {
     "id": 35511,
     "name": "Ceresbyen 43",
     "latitude": "56.15684",
     "longitude": "10.1927326",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 3853,
-    "name": "Christiansgade/Memphis Roadhouse",
-    "latitude": "56.1557301",
-    "longitude": "10.2036515",
     "thumbnail_url": ""
   },
   {
@@ -1666,13 +1708,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 15467,
-    "name": "Rema 1000 Søren Frichs Vej",
-    "latitude": "56.1526959",
-    "longitude": "10.1862181",
-    "thumbnail_url": ""
-  },
-  {
     "id": 27045,
     "name": "Polensgade 15",
     "latitude": "56.1537881",
@@ -1687,24 +1722,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 34973,
-    "name": "Ester Aggebos Gade 7",
-    "latitude": "56.1664868",
-    "longitude": "10.2258545",
-    "thumbnail_url": ""
-  },
-  {
     "id": 34721,
     "name": "Frederikshaldsgade",
     "latitude": "56.1776",
     "longitude": "10.1959567",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4998,
-    "name": "Daugbjergvej 17",
-    "latitude": "56.1550546",
-    "longitude": "10.1839198",
     "thumbnail_url": ""
   },
   {
@@ -1719,13 +1740,6 @@
     "name": "Tordenskjoldsgade 56",
     "latitude": "56.172137",
     "longitude": "10.2163182",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 7567,
-    "name": "Silkeborgvej/Ennova",
-    "latitude": "56.156047",
-    "longitude": "10.1836543",
     "thumbnail_url": ""
   },
   {
@@ -1796,13 +1810,6 @@
     "name": "Nørregade/Letbanen/AU",
     "latitude": "56.1673903",
     "longitude": "10.2070472",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4347,
-    "name": "Escapist",
-    "latitude": "56.1584156",
-    "longitude": "10.2025913",
     "thumbnail_url": ""
   },
   {
@@ -2478,13 +2485,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 3873,
-    "name": "Bruuns Gade/Føtex",
-    "latitude": "56.1466697",
-    "longitude": "10.2039834",
-    "thumbnail_url": ""
-  },
-  {
     "id": 32901,
     "name": "Åbyvej 79",
     "latitude": "56.1488211",
@@ -2706,13 +2706,6 @@
     "name": "Østergade/Fjall Raven",
     "latitude": "56.1538893",
     "longitude": "10.2077539",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 4886,
-    "name": "Nørre Alle",
-    "latitude": "56.159852",
-    "longitude": "10.2043851",
     "thumbnail_url": ""
   },
   {
