@@ -1,12 +1,5 @@
 [
   {
-    "id": 29500,
-    "name": "Warmonderweg",
-    "latitude": "52.1768989",
-    "longitude": "4.4750943",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29515,
     "name": "Duinzichtstraat",
     "latitude": "52.1836898",
@@ -14,17 +7,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 29500,
+    "name": "Warmonderweg",
+    "latitude": "52.1768989",
+    "longitude": "4.4750943",
+    "thumbnail_url": ""
+  },
+  {
     "id": 29490,
     "name": "LIDL Boerhaaveplein",
     "latitude": "52.1915051",
     "longitude": "4.4756063",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29569,
-    "name": "Corpus Hilton",
-    "latitude": "52.1702991",
-    "longitude": "4.4531188",
     "thumbnail_url": ""
   },
   {
@@ -102,6 +95,13 @@
     "name": "Zwembad Poelmeer",
     "latitude": "52.1840542",
     "longitude": "4.4865418",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29569,
+    "name": "Corpus Hilton",
+    "latitude": "52.1702991",
+    "longitude": "4.4531188",
     "thumbnail_url": ""
   },
   {
@@ -189,17 +189,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 36818,
+    "name": "Leiden Kooilaan II",
+    "latitude": "52.1664375",
+    "longitude": "4.5064219",
+    "thumbnail_url": ""
+  },
+  {
     "id": 36817,
     "name": "Leiden Kooilaan",
     "latitude": "52.1630375",
     "longitude": "4.5063281",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 37363,
-    "name": "Hazenboslaan 2",
-    "latitude": "52.1857023",
-    "longitude": "4.4780951",
     "thumbnail_url": ""
   },
   {
@@ -210,10 +210,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 31372,
-    "name": "Fietsenstalling Universiteit",
-    "latitude": "52.1678733",
-    "longitude": "4.4595188",
+    "id": 36794,
+    "name": "Leiden Kennedylaan II",
+    "latitude": "52.1411875",
+    "longitude": "4.4713594",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 36811,
+    "name": "Leiden J.C. de Rijpstraat",
+    "latitude": "52.1600625",
+    "longitude": "4.5096094",
     "thumbnail_url": ""
   },
   {
@@ -231,17 +238,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 36794,
-    "name": "Leiden Kennedylaan II",
-    "latitude": "52.1411875",
-    "longitude": "4.4713594",
+    "id": 37363,
+    "name": "Hazenboslaan 2",
+    "latitude": "52.1857023",
+    "longitude": "4.4780951",
     "thumbnail_url": ""
   },
   {
-    "id": 36821,
-    "name": "Leiden Mauritsstraat",
-    "latitude": "52.1645375",
-    "longitude": "4.4978281",
+    "id": 31372,
+    "name": "Fietsenstalling Universiteit",
+    "latitude": "52.1678733",
+    "longitude": "4.4595188",
     "thumbnail_url": ""
   },
   {
@@ -249,6 +256,20 @@
     "name": "LVV Lugdunum",
     "latitude": "52.174634",
     "longitude": "4.4849702",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29557,
+    "name": "Bio Science Park",
+    "latitude": "52.1664702",
+    "longitude": "4.4595661",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 36821,
+    "name": "Leiden Mauritsstraat",
+    "latitude": "52.1645375",
+    "longitude": "4.4978281",
     "thumbnail_url": ""
   },
   {
@@ -287,13 +308,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 36818,
-    "name": "Leiden Kooilaan II",
-    "latitude": "52.1664375",
-    "longitude": "4.5064219",
-    "thumbnail_url": ""
-  },
-  {
     "id": 36781,
     "name": "Leiden Vreewijk",
     "latitude": "52.1595625",
@@ -305,13 +319,6 @@
     "name": "Dahlialaan 3",
     "latitude": "52.1900581",
     "longitude": "4.4729597",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29549,
-    "name": "Leidsche Hogeschool",
-    "latitude": "52.1668436",
-    "longitude": "4.4723327",
     "thumbnail_url": ""
   },
   {
@@ -357,34 +364,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29557,
-    "name": "Bio Science Park",
-    "latitude": "52.1664702",
-    "longitude": "4.4595661",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 36811,
-    "name": "Leiden J.C. de Rijpstraat",
-    "latitude": "52.1600625",
-    "longitude": "4.5096094",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35536,
-    "name": "Bargelaan Leiden Central",
-    "latitude": "52.1661979",
-    "longitude": "4.4800498",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 37310,
-    "name": "Coa",
-    "latitude": "52.1646615",
-    "longitude": "4.4570324",
-    "thumbnail_url": ""
-  },
-  {
     "id": 37167,
     "name": "Maresingel",
     "latitude": "52.1646603",
@@ -417,6 +396,20 @@
     "name": "De Vink Leiden",
     "latitude": "52.1475188",
     "longitude": "4.4561504",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 35536,
+    "name": "Bargelaan Leiden Central",
+    "latitude": "52.1661979",
+    "longitude": "4.4800498",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 37310,
+    "name": "Coa",
+    "latitude": "52.1646615",
+    "longitude": "4.4570324",
     "thumbnail_url": ""
   },
   {
@@ -875,6 +868,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 29405,
+    "name": "Dirk van den Broek",
+    "latitude": "52.2047739",
+    "longitude": "4.4078392",
+    "thumbnail_url": ""
+  },
+  {
     "id": 29436,
     "name": "Bibliotheek Katwijk",
     "latitude": "52.2010344",
@@ -963,13 +963,6 @@
     "name": "Anjelierstraat",
     "latitude": "52.1923465",
     "longitude": "4.4425133",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29405,
-    "name": "Dirk van den Broek",
-    "latitude": "52.2047739",
-    "longitude": "4.4078392",
     "thumbnail_url": ""
   },
   {
@@ -1106,24 +1099,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29411,
-    "name": "Boulevard",
-    "latitude": "52.2093116",
-    "longitude": "4.3975075",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29464,
     "name": "Rijnstraat",
     "latitude": "52.1965083",
     "longitude": "4.4245131",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29451,
-    "name": "Bosplein",
-    "latitude": "52.1971545",
-    "longitude": "4.4115806",
     "thumbnail_url": ""
   },
   {
@@ -1166,6 +1145,20 @@
     "name": "Andreasplein ",
     "latitude": "52.2024054",
     "longitude": "4.3932137",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29411,
+    "name": "Boulevard",
+    "latitude": "52.2093116",
+    "longitude": "4.3975075",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29451,
+    "name": "Bosplein",
+    "latitude": "52.1971545",
+    "longitude": "4.4115806",
     "thumbnail_url": ""
   },
   {

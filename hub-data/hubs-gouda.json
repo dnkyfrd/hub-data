@@ -63,17 +63,17 @@
     "thumbnail_url": ""
   },
   {
-    "id": 32943,
-    "name": "Nieuwehaven 2",
-    "latitude": "52.0126417",
-    "longitude": "4.70635",
-    "thumbnail_url": ""
-  },
-  {
     "id": 34820,
     "name": "Stolwijkersluis Noord",
     "latitude": "52.006299",
     "longitude": "4.7211935",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 33401,
+    "name": "Zuiderwerf",
+    "latitude": "52.0353941",
+    "longitude": "4.7152866",
     "thumbnail_url": ""
   },
   {
@@ -109,6 +109,13 @@
     "name": "Willem and Marialaan",
     "latitude": "52.0189929",
     "longitude": "4.7163397",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32941,
+    "name": "Herpstraat",
+    "latitude": "52.0142048",
+    "longitude": "4.7079819",
     "thumbnail_url": ""
   },
   {
@@ -189,38 +196,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 37298,
-    "name": "Station Gouda Noord",
-    "latitude": "52.0181329",
-    "longitude": "4.7066576",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32896,
-    "name": "Groenhovenpark",
-    "latitude": "52.0232967",
-    "longitude": "4.6889633",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32941,
-    "name": "Herpstraat",
-    "latitude": "52.0142048",
-    "longitude": "4.7079819",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 33401,
-    "name": "Zuiderwerf",
-    "latitude": "52.0353941",
-    "longitude": "4.7152866",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32845,
-    "name": "Westergouwe",
-    "latitude": "52.0042545",
-    "longitude": "4.6864806",
+    "id": 38027,
+    "name": "Gouda Antwerpseweg ",
+    "latitude": "52.0209457",
+    "longitude": "4.6877286",
     "thumbnail_url": ""
   },
   {
@@ -252,6 +231,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 32845,
+    "name": "Westergouwe",
+    "latitude": "52.0042545",
+    "longitude": "4.6864806",
+    "thumbnail_url": ""
+  },
+  {
     "id": 32914,
     "name": "Olympia",
     "latitude": "52.0240568",
@@ -263,6 +249,13 @@
     "name": "Olympiadeplein",
     "latitude": "52.0112246",
     "longitude": "4.7379174",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 32943,
+    "name": "Nieuwehaven 2",
+    "latitude": "52.0126417",
+    "longitude": "4.70635",
     "thumbnail_url": ""
   },
   {
@@ -424,6 +417,13 @@
     "name": "Jerusalem straat",
     "latitude": "52.0115605",
     "longitude": "4.7127482",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 37298,
+    "name": "Station Gouda Noord",
+    "latitude": "52.0181329",
+    "longitude": "4.7066576",
     "thumbnail_url": ""
   },
   {
@@ -697,13 +697,6 @@
     "name": "Turfsingel",
     "latitude": "52.0084192",
     "longitude": "4.7048642",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 32885,
-    "name": "Elburgplein",
-    "latitude": "52.0262372",
-    "longitude": "4.6757817",
     "thumbnail_url": ""
   }
 ]
