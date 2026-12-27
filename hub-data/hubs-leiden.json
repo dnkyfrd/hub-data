@@ -196,13 +196,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 36817,
-    "name": "Leiden Kooilaan",
-    "latitude": "52.1630375",
-    "longitude": "4.5063281",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29535,
     "name": "Albinusweg",
     "latitude": "52.1701244",
@@ -217,10 +210,24 @@
     "thumbnail_url": ""
   },
   {
+    "id": 37310,
+    "name": "Coa",
+    "latitude": "52.1646615",
+    "longitude": "4.4570324",
+    "thumbnail_url": ""
+  },
+  {
     "id": 36811,
     "name": "Leiden J.C. de Rijpstraat",
     "latitude": "52.1600625",
     "longitude": "4.5096094",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 36817,
+    "name": "Leiden Kooilaan",
+    "latitude": "52.1630375",
+    "longitude": "4.5063281",
     "thumbnail_url": ""
   },
   {
@@ -259,10 +266,10 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29557,
-    "name": "Bio Science Park",
-    "latitude": "52.1664702",
-    "longitude": "4.4595661",
+    "id": 35536,
+    "name": "Bargelaan Leiden Central",
+    "latitude": "52.1661979",
+    "longitude": "4.4800498",
     "thumbnail_url": ""
   },
   {
@@ -277,6 +284,13 @@
     "name": "SRON",
     "latitude": "52.1691082",
     "longitude": "4.4576705",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29557,
+    "name": "Bio Science Park",
+    "latitude": "52.1664702",
+    "longitude": "4.4595661",
     "thumbnail_url": ""
   },
   {
@@ -336,13 +350,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29537,
-    "name": "Corpus",
-    "latitude": "52.170238",
-    "longitude": "4.4585543",
-    "thumbnail_url": ""
-  },
-  {
     "id": 31377,
     "name": "Lijsterstraat I",
     "latitude": "52.1734886",
@@ -392,24 +399,17 @@
     "thumbnail_url": ""
   },
   {
+    "id": 29537,
+    "name": "Corpus",
+    "latitude": "52.170238",
+    "longitude": "4.4585543",
+    "thumbnail_url": ""
+  },
+  {
     "id": 32355,
     "name": "De Vink Leiden",
     "latitude": "52.1475188",
     "longitude": "4.4561504",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 35536,
-    "name": "Bargelaan Leiden Central",
-    "latitude": "52.1661979",
-    "longitude": "4.4800498",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 37310,
-    "name": "Coa",
-    "latitude": "52.1646615",
-    "longitude": "4.4570324",
     "thumbnail_url": ""
   },
   {
@@ -700,13 +700,6 @@
     "thumbnail_url": ""
   },
   {
-    "id": 29373,
-    "name": "Fietsparkeerplaats Noordduinen",
-    "latitude": "52.2123027",
-    "longitude": "4.4035973",
-    "thumbnail_url": ""
-  },
-  {
     "id": 29426,
     "name": "Boulevard 13",
     "latitude": "52.1979421",
@@ -725,13 +718,6 @@
     "name": "Laan van Verhof 3",
     "latitude": "52.1880131",
     "longitude": "4.4547274",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29359,
-    "name": "Lageweg",
-    "latitude": "52.2012387",
-    "longitude": "4.4344735",
     "thumbnail_url": ""
   },
   {
@@ -763,6 +749,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 29373,
+    "name": "Fietsparkeerplaats Noordduinen",
+    "latitude": "52.2123027",
+    "longitude": "4.4035973",
+    "thumbnail_url": ""
+  },
+  {
     "id": 29429,
     "name": "Sportlaan Katwijk",
     "latitude": "52.1951895",
@@ -781,6 +774,13 @@
     "name": "Gemeentewerf Katwijk",
     "latitude": "52.2035062",
     "longitude": "4.4338814",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29359,
+    "name": "Lageweg",
+    "latitude": "52.2012387",
+    "longitude": "4.4344735",
     "thumbnail_url": ""
   },
   {
@@ -812,6 +812,13 @@
     "thumbnail_url": ""
   },
   {
+    "id": 29357,
+    "name": "Basic Fit Katwijk Ambachtsweg",
+    "latitude": "52.2018461",
+    "longitude": "4.4298077",
+    "thumbnail_url": ""
+  },
+  {
     "id": 29367,
     "name": "Biltlaan ",
     "latitude": "52.2066111",
@@ -830,13 +837,6 @@
     "name": "Torenvlietslaan",
     "latitude": "52.1745127",
     "longitude": "4.4404774",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29357,
-    "name": "Basic Fit Katwijk Ambachtsweg",
-    "latitude": "52.2018461",
-    "longitude": "4.4298077",
     "thumbnail_url": ""
   },
   {
@@ -942,6 +942,13 @@
     "name": "1e Mientlaan",
     "latitude": "52.1808506",
     "longitude": "4.4088854",
+    "thumbnail_url": ""
+  },
+  {
+    "id": 29439,
+    "name": "Voorstraat 2",
+    "latitude": "52.2041409",
+    "longitude": "4.3957815",
     "thumbnail_url": ""
   },
   {
@@ -1061,13 +1068,6 @@
     "name": "Hoogvliet",
     "latitude": "52.2035163",
     "longitude": "4.3970837",
-    "thumbnail_url": ""
-  },
-  {
-    "id": 29439,
-    "name": "Voorstraat 2",
-    "latitude": "52.2041409",
-    "longitude": "4.3957815",
     "thumbnail_url": ""
   },
   {
